@@ -1,0 +1,14 @@
+{
+    "display_name": "智能创作助手",
+    "loading_order": 15,
+    "requires": [],
+    "optional": ["quick-reply"],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "你的名字",
+    "version": "2.1.0",
+    "homePage": "https://github.com/your-repo",
+    "description": "整合场景构建与智能生图的一站式创作助手",
+    "icon": "🎨",
+    "tags": ["roleplay", "image", "generation", "utility", "assistant"]
+}
